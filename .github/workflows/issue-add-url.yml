@@ -1,0 +1,108 @@
+name: Issue Contest URL Auto-Import
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  import-url:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'contest-submission') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Extract contest URL and optional category from issue body
+        id: extract
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const body = process.env.ISSUE_BODY || "";
+            const urlMatch = body.match(/https:\/\/[^\s<>")\]`]+/i);
+            const url = urlMatch ? urlMatch[0].replace(/[.,;!?]+$/, "") : "";
+            const catMatch = body.match(/赛道分类[^\n]*\n+\s*(hackathon|harmony-eco|ai-llm|cloud-opensource|hardware-iot|security-web3)\b/i);
+            const category = catMatch ? catMatch[1].toLowerCase() : "";
+            const out = process.env.GITHUB_OUTPUT;
+            fs.appendFileSync(out, `url=${url}\n`);
+            fs.appendFileSync(out, `category=${category}\n`);
+          '
+
+      - name: Comment if no valid HTTPS URL found
+        if: steps.extract.outputs.url == ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "未能从 Issue 正文中提取到有效的 \`https://\` 赛事链接，请补充完整 URL 后重新触发。"
+          exit 1
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run add-url importer and verify tests
+        id: import
+        continue-on-error: true
+        env:
+          CONTEST_URL: ${{ steps.extract.outputs.url }}
+          CONTEST_CATEGORY: ${{ steps.extract.outputs.category }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+        run: |
+          set -o pipefail
+          if [ -n "$CONTEST_CATEGORY" ]; then
+            npm run add-url -- "$CONTEST_URL" --category="$CONTEST_CATEGORY" 2>&1 | tee import-output.log
+          else
+            npm run add-url -- "$CONTEST_URL" 2>&1 | tee import-output.log
+          fi
+          npm test 2>&1 | tee -a import-output.log
+
+      - name: Comment failure output on issue
+        if: steps.import.outcome != 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          CONTEST_URL: ${{ steps.extract.outputs.url }}
+        run: |
+          LOG_TAIL=$(tail -n 60 import-output.log || true)
+          gh issue comment "$ISSUE_NUMBER" --body "$(printf '自动导入 `%s` 未通过校验或抓取失败：\n\n```\n%s\n```' "$CONTEST_URL" "$LOG_TAIL")"
+          exit 1
+
+      - name: Create PR with imported contest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          CONTEST_URL: ${{ steps.extract.outputs.url }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seed-contests.json data/contests.json public/data/contests.json
+          if git diff --cached --quiet; then
+            gh issue comment "$ISSUE_NUMBER" --body "URL \`$CONTEST_URL\` 解析完成后未产生数据变更（可能已存在于赛讯库中）。"
+            exit 0
+          fi
+          BRANCH="chore/add-contest-issue-${ISSUE_NUMBER}"
+          git checkout -b "$BRANCH"
+          git commit -m "chore(data): import contest from issue #${ISSUE_NUMBER}"
+          git push --force-with-lease -u origin "$BRANCH"
+          PR_URL=$(gh pr create \
+            --title "chore(data): import contest from #${ISSUE_NUMBER}" \
+            --body "$(printf 'Closes #%s\n\n- Source URL: %s\n- Automated via `npm run add-url` and verified with `npm test`.' "$ISSUE_NUMBER" "$CONTEST_URL")" \
+            --head "$BRANCH")
+          gh issue comment "$ISSUE_NUMBER" --body "已自动解析并通过单元测试，PR 已创建：$PR_URL"

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 在线体验 · HackRadar Live Demo
+    url: https://contest-list.vercel.app
+    about: 直接访问已部署的赛脉 HackRadar 线上生产站点

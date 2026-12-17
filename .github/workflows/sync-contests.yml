@@ -1,0 +1,45 @@
+name: Daily Contest Sync
+
+on:
+  schedule:
+    # Run daily at 01:00 UTC (09:00 Asia/Shanghai)
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync contests dataset
+        run: npm run sync
+
+      - name: Run verification tests
+        run: npm test
+
+      - name: Commit updated dataset if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contests.json public/data/contests.json
+          if git diff --cached --quiet; then
+            echo "No dataset changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): daily contest sync ($(date -u +'%Y-%m-%d'))"
+          git push

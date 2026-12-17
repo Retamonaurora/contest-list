@@ -1,0 +1,38 @@
+name: 提交新赛事 URL
+description: 粘贴任意企业/社区挑战赛或顶会 Workshop 链接，自动解析并创建更新 PR
+title: "[投稿] "
+labels: ["contest-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交赛事官网 URL 后，若由仓库维护者发起或打上 `contest-submission` 标签，GitHub Actions 会自动运行 `npm run add-url` 解析并生成 PR。
+        注意：纯高校学科竞赛（互联网+、挑战杯、蓝桥杯、数模、仅限在校生）会被自动拦截。
+  - type: input
+    id: url
+    attributes:
+      label: 赛事官网 URL
+      description: 请输入完整的 https:// 赛事主页链接
+      placeholder: https://example.com/hackathon-2027
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 赛道分类（可选）
+      description: 选择 auto 将由脚本根据页面内容自动识别
+      options:
+        - auto
+        - hackathon
+        - harmony-eco
+        - ai-llm
+        - cloud-opensource
+        - hardware-iot
+        - security-web3
+      default: 0
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充备注（可选）
+      description: 如奖金亮点、截止日期说明或基线仓库链接
+      placeholder: 例如：含免费 A100 算力券，截止日期为 2027-03-15

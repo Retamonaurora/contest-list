@@ -1,0 +1,525 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --glass-bar-bg: rgba(7, 11, 24, 0.84);
+  --glass-dock-bg: rgba(9, 14, 30, 0.8);
+  --glass-card-bg: linear-gradient(155deg, rgba(16, 24, 48, 0.86) 0%, rgba(10, 15, 32, 0.91) 100%);
+  --glass-card-hover-bg: linear-gradient(155deg, rgba(22, 34, 66, 0.92) 0%, rgba(13, 21, 44, 0.95) 100%);
+  --glass-modal-bg: rgba(11, 17, 34, 0.86);
+  --glass-sub-bg: rgba(15, 23, 42, 0.64);
+  --glass-pill-bg: rgba(24, 34, 56, 0.72);
+  --glass-pill-hover-bg: rgba(41, 56, 86, 0.86);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-border-subtle: rgba(148, 163, 184, 0.2);
+  --glass-border-hover: rgba(56, 189, 248, 0.62);
+  --chamfer-border: linear-gradient(135deg, rgba(255, 255, 255, 0.24) 0%, rgba(148, 163, 184, 0.14) 50%, rgba(56, 189, 248, 0.28) 100%);
+  --chamfer-border-hover: linear-gradient(135deg, rgba(56, 189, 248, 0.82) 0%, rgba(168, 85, 247, 0.72) 55%, rgba(244, 63, 94, 0.72) 100%);
+  --glass-shadow: 0 8px 24px rgba(2, 6, 23, 0.36);
+  --table-head-bg: rgba(11, 17, 34, 0.96);
+  --table-row-alt: rgba(30, 41, 59, 0.24);
+  --table-row-hover: rgba(56, 189, 248, 0.12);
+  --select-option-bg: #0f172a;
+  --select-option-fg: #f8fafc;
+  --grid-line: rgba(148, 163, 184, 0.055);
+}
+
+[data-theme='light'] {
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --glass-bar-bg: rgba(255, 255, 255, 0.82);
+  --glass-dock-bg: rgba(255, 255, 255, 0.78);
+  --glass-card-bg: linear-gradient(155deg, rgba(255, 255, 255, 0.89) 0%, rgba(244, 247, 254, 0.93) 100%);
+  --glass-card-hover-bg: linear-gradient(155deg, rgba(255, 255, 255, 0.96) 0%, rgba(238, 243, 255, 0.97) 100%);
+  --glass-modal-bg: rgba(255, 255, 255, 0.88);
+  --glass-sub-bg: rgba(241, 245, 249, 0.78);
+  --glass-pill-bg: rgba(255, 255, 255, 0.86);
+  --glass-pill-hover-bg: rgba(255, 255, 255, 0.98);
+  --glass-border: rgba(15, 23, 42, 0.13);
+  --glass-border-subtle: rgba(15, 23, 42, 0.1);
+  --glass-border-hover: rgba(79, 70, 229, 0.58);
+  --chamfer-border: linear-gradient(135deg, rgba(15, 23, 42, 0.16) 0%, rgba(148, 163, 184, 0.24) 50%, rgba(99, 102, 241, 0.3) 100%);
+  --chamfer-border-hover: linear-gradient(135deg, rgba(14, 165, 233, 0.78) 0%, rgba(99, 102, 241, 0.78) 55%, rgba(244, 63, 94, 0.68) 100%);
+  --glass-shadow: 0 6px 20px rgba(31, 38, 135, 0.08);
+  --table-head-bg: rgba(248, 250, 252, 0.96);
+  --table-row-alt: rgba(255, 255, 255, 0.42);
+  --table-row-hover: rgba(238, 242, 255, 0.78);
+  --select-option-bg: #ffffff;
+  --select-option-fg: #0f172a;
+  --grid-line: rgba(15, 23, 42, 0.045);
+}
+
+@layer base {
+  html {
+    font-family: Inter, "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: transparent !important;
+    color: var(--text-primary) !important;
+    overflow-x: hidden;
+  }
+
+  select option {
+    background-color: var(--select-option-bg);
+    color: var(--select-option-fg);
+  }
+}
+
+/* Isolated GPU-promoted Multi-Color Aurora Canvas + Blueprint Micro-Grid */
+.aurora-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  transform: translateZ(0);
+  will-change: transform;
+  contain: strict;
+  background:
+    repeating-linear-gradient(90deg, var(--grid-line) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(0deg, var(--grid-line) 0 1px, transparent 1px 48px),
+    radial-gradient(58% 52% at 8% 6%, rgba(14, 165, 233, 0.38) 0%, rgba(14, 165, 233, 0) 68%),
+    radial-gradient(54% 52% at 92% 10%, rgba(139, 92, 246, 0.42) 0%, rgba(139, 92, 246, 0) 68%),
+    radial-gradient(46% 44% at 50% 24%, rgba(244, 63, 94, 0.24) 0%, rgba(244, 63, 94, 0) 70%),
+    radial-gradient(50% 48% at 14% 88%, rgba(16, 185, 129, 0.28) 0%, rgba(16, 185, 129, 0) 70%),
+    radial-gradient(52% 48% at 86% 86%, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0) 70%),
+    linear-gradient(145deg, #050816 0%, #0b1128 48%, #071021 100%);
+}
+
+[data-theme='light'] .aurora-canvas {
+  background:
+    repeating-linear-gradient(90deg, var(--grid-line) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(0deg, var(--grid-line) 0 1px, transparent 1px 48px),
+    radial-gradient(62% 58% at 8% 6%, rgba(56, 189, 248, 0.4) 0%, rgba(56, 189, 248, 0) 70%),
+    radial-gradient(56% 52% at 92% 10%, rgba(168, 85, 247, 0.34) 0%, rgba(168, 85, 247, 0) 68%),
+    radial-gradient(50% 48% at 54% 26%, rgba(251, 113, 133, 0.26) 0%, rgba(251, 113, 133, 0) 70%),
+    radial-gradient(52% 50% at 16% 86%, rgba(52, 211, 153, 0.28) 0%, rgba(52, 211, 153, 0) 70%),
+    radial-gradient(56% 52% at 86% 84%, rgba(251, 191, 36, 0.26) 0%, rgba(251, 191, 36, 0) 70%),
+    linear-gradient(135deg, #eef4ff 0%, #f8f0ff 36%, #ecfeff 70%, #fffbeb 100%);
+}
+
+/* True Frosted Glass ONLY on Single Sticky Command Bar, Modals, and Floating Tray (<=3 composited layers) */
+.glass-bar {
+  background: var(--glass-bar-bg);
+  backdrop-filter: blur(14px) saturate(165%);
+  -webkit-backdrop-filter: blur(14px) saturate(165%);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.glass-dock {
+  background: var(--glass-dock-bg);
+  backdrop-filter: blur(14px) saturate(165%);
+  -webkit-backdrop-filter: blur(14px) saturate(165%);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+/* 60–120fps Chamfered Glass Card: ZERO per-card GPU backdrop readbacks + content-visibility virtualization */
+.chamfer-card {
+  position: relative;
+  padding: 1px;
+  background: var(--chamfer-border);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 14px) 0,
+    100% 14px,
+    100% 100%,
+    14px 100%,
+    0 calc(100% - 14px)
+  );
+  content-visibility: auto;
+  contain-intrinsic-size: auto 310px;
+  contain: layout style paint;
+  transition: transform 140ms ease, background 140ms ease;
+}
+
+.chamfer-card:hover {
+  transform: translateY(-2px);
+  background: var(--chamfer-border-hover);
+}
+
+.chamfer-card-inner {
+  background: var(--glass-card-bg);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 13.5px) 0,
+    100% 13.5px,
+    100% 100%,
+    13.5px 100%,
+    0 calc(100% - 13.5px)
+  );
+}
+
+[data-theme='light'] .chamfer-card-inner {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.chamfer-card:hover .chamfer-card-inner {
+  background: var(--glass-card-hover-bg);
+}
+
+/* Floating Tray (single composited frosted glass dock) */
+.chamfer-tray {
+  position: relative;
+  padding: 1px;
+  background: var(--chamfer-border-hover);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 12px) 0,
+    100% 12px,
+    100% 100%,
+    12px 100%,
+    0 calc(100% - 12px)
+  );
+}
+
+.chamfer-tray-inner {
+  background: var(--glass-modal-bg);
+  backdrop-filter: blur(14px) saturate(165%);
+  -webkit-backdrop-filter: blur(14px) saturate(165%);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 11.5px) 0,
+    100% 11.5px,
+    100% 100%,
+    11.5px 100%,
+    0 calc(100% - 11.5px)
+  );
+}
+
+/* 45° Chamfered Architectural Modal Frame (single true frosted glass modal) */
+.chamfer-modal {
+  position: relative;
+  padding: 1px;
+  background: var(--chamfer-border-hover);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 20px) 0,
+    100% 20px,
+    100% 100%,
+    20px 100%,
+    0 calc(100% - 20px)
+  );
+}
+
+.chamfer-modal-inner {
+  background: var(--glass-modal-bg);
+  backdrop-filter: blur(16px) saturate(170%);
+  -webkit-backdrop-filter: blur(16px) saturate(170%);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 19.5px) 0,
+    100% 19.5px,
+    100% 100%,
+    19.5px 100%,
+    0 calc(100% - 19.5px)
+  );
+}
+
+/* 45° Chamfered Primary CTA Button & Beveled Tag Plates */
+.chamfer-btn {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 8px) 0,
+    100% 8px,
+    100% 100%,
+    8px 100%,
+    0 calc(100% - 8px)
+  );
+}
+
+.chamfer-tag {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 6px) 0,
+    100% 6px,
+    100% 100%,
+    0 100%
+  );
+}
+
+/* Sharp Architectural Glass Panels & Plates (fast translucent sheen, zero per-panel blur stutter) */
+.glass-panel {
+  background: var(--glass-card-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-sub {
+  background: var(--glass-sub-bg);
+  border: 1px solid var(--glass-border-subtle);
+}
+
+.glass-pill {
+  background: var(--glass-pill-bg);
+  border: 1px solid var(--glass-border);
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.glass-pill:hover {
+  background: var(--glass-pill-hover-bg);
+  border-color: var(--glass-border-hover);
+}
+
+/* Architectural monochrome frame for #01 Prism Pulse logo */
+.logo-frame {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(248, 250, 252, 0.28);
+  color: #f8fafc;
+}
+
+[data-theme='light'] .logo-frame {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  color: #0f172a;
+}
+
+.glass-input {
+  background: var(--glass-pill-bg);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.glass-input:hover {
+  background: var(--glass-pill-hover-bg);
+}
+
+.glass-input:focus {
+  outline: none;
+  background: var(--glass-pill-hover-bg);
+  border-color: rgba(56, 189, 248, 0.78);
+  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.3);
+}
+
+.text-ink {
+  color: var(--text-primary);
+}
+
+.text-body {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.glass-table-head {
+  background: var(--table-head-bg);
+  box-shadow: inset 0 -1px 0 var(--glass-border-subtle);
+}
+
+.glass-table-row:nth-child(even) {
+  background: var(--table-row-alt);
+}
+
+.glass-table-row:hover {
+  background: var(--table-row-hover);
+}
+
+/* Status & Semantic Plates (sharp architectural contrast) */
+.badge-open {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+  border: 1px solid rgba(52, 211, 153, 0.42);
+}
+
+[data-theme='light'] .badge-open {
+  background: rgba(16, 185, 129, 0.13);
+  color: #047857;
+  border-color: rgba(16, 185, 129, 0.36);
+}
+
+.badge-urgent {
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.28), rgba(251, 146, 60, 0.22));
+  color: #fda4af;
+  border: 1px solid rgba(251, 113, 133, 0.5);
+}
+
+[data-theme='light'] .badge-urgent {
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.15), rgba(251, 146, 60, 0.15));
+  color: #be123c;
+  border-color: rgba(244, 63, 94, 0.4);
+}
+
+.badge-upcoming {
+  background: rgba(59, 130, 246, 0.22);
+  color: #93c5fd;
+  border: 1px solid rgba(96, 165, 250, 0.46);
+}
+
+[data-theme='light'] .badge-upcoming {
+  background: rgba(59, 130, 246, 0.13);
+  color: #1d4ed8;
+  border-color: rgba(59, 130, 246, 0.36);
+}
+
+.badge-neutral {
+  background: rgba(148, 163, 184, 0.16);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+[data-theme='light'] .badge-neutral {
+  background: rgba(100, 116, 139, 0.11);
+  color: #475569;
+  border-color: rgba(148, 163, 184, 0.3);
+}
+
+/* Bookmark semantic styles */
+.bm-watching {
+  background: rgba(59, 130, 246, 0.24);
+  color: #93c5fd;
+  border: 1px solid rgba(96, 165, 250, 0.48);
+}
+[data-theme='light'] .bm-watching {
+  background: rgba(59, 130, 246, 0.14);
+  color: #1d4ed8;
+  border-color: rgba(59, 130, 246, 0.38);
+}
+
+.bm-planning {
+  background: rgba(245, 158, 11, 0.24);
+  color: #fcd34d;
+  border: 1px solid rgba(251, 191, 36, 0.48);
+}
+[data-theme='light'] .bm-planning {
+  background: rgba(245, 158, 11, 0.15);
+  color: #b45309;
+  border-color: rgba(245, 158, 11, 0.38);
+}
+
+.bm-registered {
+  background: rgba(16, 185, 129, 0.24);
+  color: #6ee7b7;
+  border: 1px solid rgba(52, 211, 153, 0.48);
+}
+[data-theme='light'] .bm-registered {
+  background: rgba(16, 185, 129, 0.15);
+  color: #047857;
+  border-color: rgba(16, 185, 129, 0.38);
+}
+
+.prize-accent {
+  background: linear-gradient(90deg, #34d399 0%, #38bdf8 55%, #c084fc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+[data-theme='light'] .prize-accent {
+  background: linear-gradient(90deg, #059669 0%, #0284c7 55%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.urgent-date {
+  color: #fda4af;
+}
+[data-theme='light'] .urgent-date {
+  color: #be123c;
+}
+
+.title-link:hover {
+  color: #7dd3fc;
+}
+[data-theme='light'] .title-link:hover {
+  color: #4f46e5;
+}
+
+.table-ext-link {
+  color: #7dd3fc;
+}
+[data-theme='light'] .table-ext-link {
+  color: #4f46e5;
+}
+
+/* Theme-aware Category Sharp Plates */
+.cat-chip-hackathon {
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.22), rgba(245, 158, 11, 0.18));
+  color: #fda4af;
+  border-color: rgba(251, 113, 133, 0.42);
+}
+[data-theme='light'] .cat-chip-hackathon {
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.12), rgba(245, 158, 11, 0.12));
+  color: #be123c;
+  border-color: rgba(244, 63, 94, 0.35);
+}
+
+.cat-chip-harmony-eco {
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(99, 102, 241, 0.2));
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.42);
+}
+[data-theme='light'] .cat-chip-harmony-eco {
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.12), rgba(99, 102, 241, 0.12));
+  color: #0369a1;
+  border-color: rgba(14, 165, 233, 0.35);
+}
+
+.cat-chip-ai-llm {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.24), rgba(6, 182, 212, 0.2));
+  color: #c4b5fd;
+  border-color: rgba(167, 139, 250, 0.44);
+}
+[data-theme='light'] .cat-chip-ai-llm {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.13), rgba(6, 182, 212, 0.12));
+  color: #6d28d9;
+  border-color: rgba(139, 92, 246, 0.35);
+}
+
+.cat-chip-cloud-opensource {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(14, 165, 233, 0.2));
+  color: #6ee7b7;
+  border-color: rgba(52, 211, 153, 0.42);
+}
+[data-theme='light'] .cat-chip-cloud-opensource {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(14, 165, 233, 0.12));
+  color: #047857;
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.cat-chip-hardware-iot {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(244, 63, 94, 0.18));
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.44);
+}
+[data-theme='light'] .cat-chip-hardware-iot {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.13), rgba(244, 63, 94, 0.12));
+  color: #b45309;
+  border-color: rgba(245, 158, 11, 0.36);
+}
+
+.cat-chip-security-web3 {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.22), rgba(16, 185, 129, 0.2));
+  color: #a5b4fc;
+  border-color: rgba(129, 140, 248, 0.44);
+}
+[data-theme='light'] .cat-chip-security-web3 {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.13), rgba(16, 185, 129, 0.12));
+  color: #4338ca;
+  border-color: rgba(99, 102, 241, 0.35);
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

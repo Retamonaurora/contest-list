@@ -1,0 +1,45 @@
+name: 缺陷反馈 (Bug Report)
+description: 反馈界面显示异常、筛选错误、赛事链接失效或同步脚本故障
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰描述你遇到的异常现象及预期行为
+      placeholder: 例如：在移动端 390px 宽度下，某板块出现横向滚动条...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 列出最小复现路径（若涉及特定 URL 参数请一并贴出）
+      placeholder: |
+        1. 打开 https://contest-list.vercel.app/?tab=...
+        2. 点击 ...
+        3. 观察到 ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 所属模块
+      options:
+        - 前端界面 / 交互 (UI)
+        - 赛事数据 / 死链 (Data)
+        - 同步或导入脚本 (Pipeline)
+        - 部署 / CI 工作流 (CI/CD)
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 运行环境（可选）
+      placeholder: 例如：Chrome 131 / Windows 11 / 1440×900 或 Node v22
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图或控制台报错（可选）
+      placeholder: 可直接拖拽截图到此处，或粘贴 Console / 终端报错信息
