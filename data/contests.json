@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:51:04.592Z",
+  "generatedAt": "2026-12-20T05:48:53.744Z",
   "sources": [
     {
       "name": "精选种子库 (Curated Seed)",
@@ -27,102 +27,22 @@
     },
     {
       "name": "DataFountain",
-      "status": "fallback",
-      "fetchedCount": 0,
+      "status": "ok",
+      "fetchedCount": 25,
       "acceptedCount": 0,
-      "filteredOutCount": 0,
-      "note": "DataFountain 抓取异常 (This operation was aborted)，已降级"
+      "filteredOutCount": 25,
+      "note": "已连通 DataFountain（抓取 25 项，均因高校赛/已过期超过45天被过滤）"
     },
     {
       "name": "Devpost Global",
       "status": "ok",
       "fetchedCount": 18,
-      "acceptedCount": 9,
-      "filteredOutCount": 9,
-      "note": "已同步 Devpost 公开高价值黑客松（收录 9 项）"
+      "acceptedCount": 8,
+      "filteredOutCount": 10,
+      "note": "已同步 Devpost 公开高价值黑客松（收录 8 项）"
     }
   ],
   "contests": [
-    {
-      "id": "modelscope-mcp-agent-challenge-2026",
-      "title": "魔搭 ModelScope MCP & 多智能体挑战赛",
-      "organizer": "魔搭社区 × 阿里云通义",
-      "platform": "魔搭社区",
-      "url": "https://www.modelscope.cn/brand/view/contest",
-      "category": "ai-llm",
-      "region": "domestic",
-      "mode": "online",
-      "location": "线上",
-      "status": "open",
-      "summary": "基于 Qwen 开源模型与 MCP 协议构建真实工作流 Agent 或工具服务，免费提供 GPU 创空间与通义 API 额度。",
-      "highlights": [
-        "分设 MCP 生态工具与多智能体应用双赛道",
-        "参赛即领免费 A10 GPU 与百万通义额度"
-      ],
-      "prizeHeadline": "¥40万现金 + 百万算力券",
-      "prizeValueUsd": 55500,
-      "perks": [
-        "免费GPU算力",
-        "通义API额度",
-        "创空间置顶"
-      ],
-      "eligibility": "全球 AI 开发者与开源爱好者可报",
-      "teamSize": "1-4人",
-      "deliverables": "魔搭创空间在线 Demo + 开源代码 + 说明文档",
-      "registrationDeadline": "2026-12-18",
-      "submissionDeadline": "2026-12-19",
-      "startDate": "2026-11-15",
-      "tags": [
-        "MCP",
-        "AI Agent",
-        "Qwen",
-        "ModelScope"
-      ],
-      "origin": "curated",
-      "updatedAt": "2026-12-16",
-      "boardType": "industry",
-      "brandKey": "modelscope",
-      "heatScore": 89
-    },
-    {
-      "id": "modelscope-454",
-      "title": "魔搭社区 AI 开源上机能力测试",
-      "organizer": "魔搭社区 × 云谷中心",
-      "platform": "魔搭社区",
-      "url": "https://modelscope.cn/competitions/454",
-      "category": "ai-llm",
-      "region": "domestic",
-      "mode": "online",
-      "location": "线上",
-      "status": "open",
-      "summary": "12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。",
-      "highlights": [
-        "联合主办：魔搭社区 × 云谷中心",
-        "核心激励：魔搭冲锋衣+华硕周边+Notebook GPU时长"
-      ],
-      "prizeHeadline": "魔搭冲锋衣+华硕周边+Notebook GPU时长",
-      "prizeValueUsd": 0,
-      "perks": [
-        "算力/硬件支持"
-      ],
-      "eligibility": "面向全社会开发者开放（不限学历与职业，个人与团队均可报名）",
-      "teamSize": "个人赛（1人）",
-      "deliverables": "开源代码仓库 + 可运行演示/评测提交 + 方案文档",
-      "submissionDeadline": "2026-12-19",
-      "startDate": "2026-12-06",
-      "tags": [
-        "LLM",
-        "魔搭社区",
-        "开源AI"
-      ],
-      "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
-      "coverImage": "https://resources.modelscope.cn/race/image/c678f60e-3904-4db1-8106-609cf564605c.png",
-      "organizerLogo": "https://resources.modelscope.cn/race/image/58ff0460-bf1d-4542-81cd-ce1d7b924f4c.png",
-      "boardType": "industry",
-      "brandKey": "modelscope",
-      "heatScore": 79
-    },
     {
       "id": "neurips-sciml-weather-protein-2026",
       "title": "NeurIPS Scientific ML 气候预测与分子建模挑战赛",
@@ -342,47 +262,6 @@
       "heatScore": 88
     },
     {
-      "id": "devpost-30789",
-      "title": "Arbiter Hacks V1",
-      "organizer": "Arbiter",
-      "platform": "Devpost",
-      "url": "https://arbiter-hacks-v1.devpost.com/",
-      "category": "ai-llm",
-      "region": "global",
-      "mode": "online",
-      "location": "线上",
-      "status": "open",
-      "summary": "Arbiter 主办全球公开黑客松，聚焦 Beginner Friendly / Machine Learning/AI / Open…",
-      "highlights": [
-        "赛道主题：Beginner Friendly / Machine Learning/AI / Open Ended",
-        "全球 2,618 人已报名"
-      ],
-      "prizeHeadline": "$7,800 奖金池",
-      "prizeValueUsd": 7800,
-      "perks": [
-        "现金奖金"
-      ],
-      "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
-      "teamSize": "1-4人（支持个人或组队）",
-      "deliverables": "可运行项目 Demo + 源码仓库 + 英文项目说明与演示视频",
-      "submissionDeadline": "2026-12-21",
-      "startDate": "2026-10-20",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended",
-        "Global Online",
-        "Devpost"
-      ],
-      "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
-      "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
-      "participantsCount": 2618,
-      "boardType": "industry",
-      "brandKey": "devpost",
-      "heatScore": 86
-    },
-    {
       "id": "devpost-31572",
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "organizer": "Atlassian",
@@ -396,12 +275,13 @@
       "summary": "Atlassian 主办全球公开黑客松，聚焦 Machine Learning/AI / Enterprise / Productivity…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Enterprise / Productivity",
-        "全球 11,692 人已报名 · Devpost 官方托管"
+        "全球 11,940 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$120,000 奖金池",
       "prizeValueUsd": 120000,
       "perks": [
         "现金奖金",
+        "实物/算力资源奖",
         "官方重点推荐"
       ],
       "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
@@ -417,9 +297,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
-      "participantsCount": 11692,
+      "participantsCount": 11940,
       "boardType": "industry",
       "brandKey": "atlassian",
       "heatScore": 99
@@ -716,7 +596,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/24cb44d5-f078-48e0-8a38-77db8a9d3950.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/01a108fc-c544-4459-ad0b-dc45317fc14c.png",
       "boardType": "industry",
@@ -755,12 +635,12 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/44cf6854-22b1-4c5e-8bf0-3e147e725396.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5cc4e9fb-844d-4fef-a186-6bb7588d71b6.JPG",
       "boardType": "industry",
       "brandKey": "alibaba",
-      "heatScore": 74
+      "heatScore": 77
     },
     {
       "id": "modelscope-342",
@@ -794,7 +674,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/abfceb0a-7772-4dbe-b0b2-82000d0e3270.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/0f528674-238d-4fec-a1e2-cbfec47cdadc.png",
       "boardType": "industry",
@@ -815,7 +695,7 @@
       "summary": "Zyrelyx 主办全球公开黑客松，聚焦 Machine Learning/AI / Open Ended / Web…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Open Ended / Web",
-        "全球 1,118 人已报名"
+        "全球 1,146 人已报名"
       ],
       "prizeHeadline": "$15,000 奖金池",
       "prizeValueUsd": 15000,
@@ -835,9 +715,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
-      "participantsCount": 1118,
+      "participantsCount": 1146,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 85
@@ -875,10 +755,10 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/a640d3f1-39a2-4649-9347-f63698af3447.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/48b94d66-1ec5-4600-9f2e-b70b0df55d3d.png",
-      "participantsCount": 1094,
+      "participantsCount": 1142,
       "boardType": "industry",
       "brandKey": "datawhale",
       "heatScore": 80
@@ -957,10 +837,10 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/15fe2575-83fd-4f7c-9655-2a213b5e5641.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/4cdb0285-3dfa-40cd-8985-2b50c4baaf0f.png",
-      "participantsCount": 210,
+      "participantsCount": 247,
       "boardType": "industry",
       "brandKey": "modelscope",
       "heatScore": 73
@@ -979,13 +859,12 @@
       "summary": "Cognizant 主办全球公开黑客松，聚焦 Machine Learning/AI / Web / Social Good…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Web / Social Good",
-        "全球 7,228 人已报名"
+        "全球 7,425 人已报名"
       ],
       "prizeHeadline": "$10,000 奖金池",
       "prizeValueUsd": 10000,
       "perks": [
-        "现金奖金",
-        "实物/算力资源奖"
+        "现金奖金"
       ],
       "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
       "teamSize": "1-4人（支持个人或组队）",
@@ -1000,9 +879,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
-      "participantsCount": 7228,
+      "participantsCount": 7425,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 90
@@ -1021,7 +900,7 @@
       "summary": "Cloud9 主办全球公开黑客松，聚焦 Databases / Gaming / Machine Learning/AI…",
       "highlights": [
         "赛道主题：Databases / Gaming / Machine Learning/AI",
-        "全球 4,218 人已报名 · Devpost 官方托管"
+        "全球 4,363 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$25,000 奖金池",
       "prizeValueUsd": 25000,
@@ -1042,9 +921,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
-      "participantsCount": 4218,
+      "participantsCount": 4363,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 85
@@ -1122,7 +1001,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "organizerLogo": "https://resources.modelscope.cn/race/image/0873ef9d-12df-4228-9243-0eec45b9e8cb.png",
       "boardType": "industry",
       "brandKey": "modelscope",
@@ -1306,7 +1185,7 @@
       "summary": "Syntax Hacks Team 主办全球公开黑客松，聚焦 Open Ended，面向开发者征集可运行原型与开源作品。",
       "highlights": [
         "赛道主题：Open Ended",
-        "全球 683 人已报名"
+        "全球 736 人已报名"
       ],
       "prizeHeadline": "$9,420 奖金池",
       "prizeValueUsd": 9420,
@@ -1325,9 +1204,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/medium_square.png",
-      "participantsCount": 683,
+      "participantsCount": 736,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 80
@@ -1412,7 +1291,7 @@
       "updatedAt": "2026-12-16",
       "boardType": "industry",
       "brandKey": "bytedance",
-      "heatScore": 83
+      "heatScore": 85
     },
     {
       "id": "harmonyos-innovation-contest-2026",
@@ -1633,7 +1512,7 @@
       "summary": "Twilio 主办全球公开黑客松，聚焦 Machine Learning/AI / Communication / Voice skills…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Communication / Voice skills",
-        "全球 5,536 人已报名 · Devpost 官方托管"
+        "全球 5,810 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$30,000 奖金池",
       "prizeValueUsd": 30000,
@@ -1654,9 +1533,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
-      "participantsCount": 5536,
+      "participantsCount": 5810,
       "boardType": "industry",
       "brandKey": "twilio",
       "heatScore": 93
@@ -1920,7 +1799,7 @@
       "summary": "XR Bootcamp 主办全球公开黑客松，聚焦 AR/VR / Machine Learning/AI / Web…",
       "highlights": [
         "赛道主题：AR/VR / Machine Learning/AI / Web",
-        "全球 1,406 人已报名"
+        "全球 1,441 人已报名"
       ],
       "prizeHeadline": "$65,000 奖金池",
       "prizeValueUsd": 65000,
@@ -1941,9 +1820,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/207/671/datas/medium_square.png",
-      "participantsCount": 1406,
+      "participantsCount": 1441,
       "boardType": "industry",
       "brandKey": "pico",
       "heatScore": 86
@@ -2766,7 +2645,7 @@
       "summary": "nebius 主办全球公开黑客松，聚焦 Machine Learning/AI / Beginner Friendly / Robotic…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Beginner Friendly / Robotic Process Automation",
-        "全球 180 人已报名 · Devpost 官方托管"
+        "全球 422 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$50,000 奖金池",
       "prizeValueUsd": 50000,
@@ -2787,12 +2666,12 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/medium_square.png",
-      "participantsCount": 180,
+      "participantsCount": 422,
       "boardType": "industry",
       "brandKey": "devpost",
-      "heatScore": 83
+      "heatScore": 85
     },
     {
       "id": "cvpr-ntire-restoration-2027",
@@ -3353,7 +3232,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/921f46b3-477c-4663-82cb-d7cc708a69b8.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/675139a3-4e4d-4f9a-bd79-4b5845796d14.png",
       "boardType": "industry",
@@ -3886,6 +3765,86 @@
       "heatScore": 92
     },
     {
+      "id": "modelscope-mcp-agent-challenge-2026",
+      "title": "魔搭 ModelScope MCP & 多智能体挑战赛",
+      "organizer": "魔搭社区 × 阿里云通义",
+      "platform": "魔搭社区",
+      "url": "https://www.modelscope.cn/brand/view/contest",
+      "category": "ai-llm",
+      "region": "domestic",
+      "mode": "online",
+      "location": "线上",
+      "status": "ended",
+      "summary": "基于 Qwen 开源模型与 MCP 协议构建真实工作流 Agent 或工具服务，免费提供 GPU 创空间与通义 API 额度。",
+      "highlights": [
+        "分设 MCP 生态工具与多智能体应用双赛道",
+        "参赛即领免费 A10 GPU 与百万通义额度"
+      ],
+      "prizeHeadline": "¥40万现金 + 百万算力券",
+      "prizeValueUsd": 55500,
+      "perks": [
+        "免费GPU算力",
+        "通义API额度",
+        "创空间置顶"
+      ],
+      "eligibility": "全球 AI 开发者与开源爱好者可报",
+      "teamSize": "1-4人",
+      "deliverables": "魔搭创空间在线 Demo + 开源代码 + 说明文档",
+      "registrationDeadline": "2026-12-18",
+      "submissionDeadline": "2026-12-19",
+      "startDate": "2026-11-15",
+      "tags": [
+        "MCP",
+        "AI Agent",
+        "Qwen",
+        "ModelScope"
+      ],
+      "origin": "curated",
+      "updatedAt": "2026-12-16",
+      "boardType": "industry",
+      "brandKey": "modelscope",
+      "heatScore": 76
+    },
+    {
+      "id": "modelscope-454",
+      "title": "魔搭社区 AI 开源上机能力测试",
+      "organizer": "魔搭社区 × 云谷中心",
+      "platform": "魔搭社区",
+      "url": "https://modelscope.cn/competitions/454",
+      "category": "ai-llm",
+      "region": "domestic",
+      "mode": "online",
+      "location": "线上",
+      "status": "ended",
+      "summary": "12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。",
+      "highlights": [
+        "联合主办：魔搭社区 × 云谷中心",
+        "核心激励：魔搭冲锋衣+华硕周边+Notebook GPU时长"
+      ],
+      "prizeHeadline": "魔搭冲锋衣+华硕周边+Notebook GPU时长",
+      "prizeValueUsd": 0,
+      "perks": [
+        "算力/硬件支持"
+      ],
+      "eligibility": "面向全社会开发者开放（不限学历与职业，个人与团队均可报名）",
+      "teamSize": "个人赛（1人）",
+      "deliverables": "开源代码仓库 + 可运行演示/评测提交 + 方案文档",
+      "submissionDeadline": "2026-12-19",
+      "startDate": "2026-12-06",
+      "tags": [
+        "LLM",
+        "魔搭社区",
+        "开源AI"
+      ],
+      "origin": "auto-sync",
+      "updatedAt": "2026-12-20",
+      "coverImage": "https://resources.modelscope.cn/race/image/c678f60e-3904-4db1-8106-609cf564605c.png",
+      "organizerLogo": "https://resources.modelscope.cn/race/image/58ff0460-bf1d-4542-81cd-ce1d7b924f4c.png",
+      "boardType": "industry",
+      "brandKey": "modelscope",
+      "heatScore": 66
+    },
+    {
       "id": "modelscope-439",
       "title": "2026 SPARK S全球AI硬件创新大赛正式启动",
       "organizer": "涂鸦 × 杭创（人工智能）营 × 火花创研社",
@@ -3917,7 +3876,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/aad16513-da76-4e8e-93bb-2e50defe78c9.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/6dbba956-0b3c-4da6-9f18-ab75b42c068d.png",
       "boardType": "industry",
@@ -3956,7 +3915,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/90b76273-a7cf-4c05-bce0-a7777d9833f0.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/371b1de5-e756-44eb-bccb-a69f6994d4c4.png",
       "boardType": "industry",
@@ -4036,7 +3995,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/a6d332c9-d835-40e8-98c6-1142498ffc0e.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/19df2ee2-f5fc-4be9-b038-cf1357c1a963.png",
       "boardType": "industry",
@@ -4075,7 +4034,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/b842ba91-563b-4a0b-8733-f90ebb5ecbc4.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5a6f65fe-c745-4313-b146-84952bbcd04f.png",
       "boardType": "industry",
@@ -4114,7 +4073,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/86800116-02b5-4257-b005-d86730752868.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/05a04a1a-3f0e-40ca-b060-e3eab0945f6d.png",
       "boardType": "industry",
@@ -4153,7 +4112,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/b0474f5c-ccc2-4f2f-9fa5-d3da83fa3c51.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/be086eae-cfe2-490d-862a-f6ba68edcc6f.jpg",
       "boardType": "industry",
@@ -4192,7 +4151,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/c055a72b-b06c-4a8a-9821-73dc566ddf81.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/137e05df-cd74-4a0f-979e-21c67f3bd111.png",
       "boardType": "industry",
@@ -4232,7 +4191,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "coverImage": "https://resources.modelscope.cn/race/image/452f9a31-236a-452f-ae25-3b3695cba129.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/20dfac57-6862-4525-93d1-cc32e184125e.jpg",
       "boardType": "industry",
