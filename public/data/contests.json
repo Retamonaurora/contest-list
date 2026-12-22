@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:41:17.927Z",
+  "generatedAt": "2026-12-22T07:12:17.973Z",
   "sources": [
     {
       "name": "精选种子库 (Curated Seed)",
@@ -21,116 +21,28 @@
       "name": "魔搭社区 ModelScope",
       "status": "ok",
       "fetchedCount": 40,
-      "acceptedCount": 16,
-      "filteredOutCount": 24,
-      "note": "已抓取魔搭社区企业/开源赛题 16 项（已过滤高校赛、线下沙龙与测试项）"
+      "acceptedCount": 17,
+      "filteredOutCount": 23,
+      "note": "已抓取魔搭社区企业/开源赛题 17 项（已过滤高校赛、线下沙龙与测试项）"
     },
     {
       "name": "DataFountain",
-      "status": "fallback",
-      "fetchedCount": 0,
+      "status": "ok",
+      "fetchedCount": 25,
       "acceptedCount": 0,
-      "filteredOutCount": 0,
-      "note": "DataFountain 抓取异常 (This operation was aborted)，已降级"
+      "filteredOutCount": 25,
+      "note": "已连通 DataFountain（抓取 25 项，均因高校赛/已过期超过45天被过滤）"
     },
     {
       "name": "Devpost Global",
       "status": "ok",
       "fetchedCount": 17,
-      "acceptedCount": 8,
-      "filteredOutCount": 9,
-      "note": "已同步 Devpost 公开高价值黑客松（收录 8 项）"
+      "acceptedCount": 7,
+      "filteredOutCount": 10,
+      "note": "已同步 Devpost 公开高价值黑客松（收录 7 项）"
     }
   ],
   "contests": [
-    {
-      "id": "neurips-arc-agi-reasoning-2026",
-      "title": "NeurIPS × ARC Prize 抽象推理与通用智能挑战赛",
-      "organizer": "NeurIPS Competition Track × ARC Prize",
-      "platform": "Kaggle / ARC Prize",
-      "url": "https://arcprize.org/",
-      "category": "ai-llm",
-      "region": "global",
-      "mode": "online",
-      "location": "全球线上 / NeurIPS",
-      "status": "open",
-      "summary": "直击大模型记忆局限的网格抽象推理基准（ARC-AGI-2），鼓励测试时训练（TTT）、程序合成与符号神经混合方案。",
-      "highlights": [
-        "Kaggle 离线算力沙盒运行，强制开源才可领奖",
-        "单设高含金量技术论文奖，重点奖励原创思想"
-      ],
-      "prizeHeadline": "$1,000,000 USD 大奖与论文奖",
-      "prizeValueUsd": 1000000,
-      "perks": [
-        "百万美元奖金池",
-        "独立论文奖",
-        "NeurIPS现场受邀"
-      ],
-      "eligibility": "全球 AI 研究员、开发者与跨学科团队开放",
-      "teamSize": "1-5人",
-      "deliverables": "Kaggle 离线可复现代码 + 开源技术论文",
-      "registrationDeadline": "2026-12-19",
-      "submissionDeadline": "2026-12-21",
-      "startDate": "2026-06-15",
-      "tags": [
-        "NeurIPS",
-        "ARC-AGI",
-        "抽象推理",
-        "TTT"
-      ],
-      "origin": "curated",
-      "updatedAt": "2026-12-17",
-      "brandKey": "neurips",
-      "boardType": "research",
-      "venue": "NeurIPS 2026",
-      "ccfTier": "CCF-A",
-      "researchArea": "multimodal-llm",
-      "paperOpportunity": "设独立 Paper Award + NeurIPS 现场演讲",
-      "datasetBenchmark": "ARC-AGI-2 (Private Held-Out Eval)",
-      "computeTier": "Kaggle 离线 GPU · 单卡可做小模型 TTT",
-      "repoUrl": "https://github.com/arcprize/ARC-AGI-2",
-      "heatScore": 99
-    },
-    {
-      "id": "harmonyos-geek-marathon-2026",
-      "title": "鸿蒙极客马拉松：端侧 AI 与软总线专场",
-      "organizer": "华为开发者联盟 × 稀土掘金",
-      "platform": "华为开发者官网",
-      "url": "https://developer.huawei.com/consumer/cn/programs/",
-      "category": "harmony-eco",
-      "region": "domestic",
-      "mode": "offline",
-      "location": "东莞松山湖",
-      "status": "open",
-      "summary": "36 小时线下极限开发，现场提供全套鸿蒙真机与盘古端侧接口，快速落地分布式软总线协同原型。",
-      "highlights": [
-        "现场配发手机平板穿戴全套真机调试",
-        "聚焦分布式软总线与小艺智能体接入"
-      ],
-      "prizeHeadline": "¥60万现金 + 旗舰真机套装",
-      "prizeValueUsd": 83000,
-      "perks": [
-        "差旅补贴",
-        "真机调试套件",
-        "生态直推"
-      ],
-      "eligibility": "全社会开发者开放报名",
-      "teamSize": "2-4人",
-      "deliverables": "现场可运行原型 + 源码仓 + 5分钟路演",
-      "registrationDeadline": "2026-12-19",
-      "submissionDeadline": "2026-12-21",
-      "startDate": "2026-11-25",
-      "tags": [
-        "HarmonyOS",
-        "软总线",
-        "极客马拉松"
-      ],
-      "origin": "curated",
-      "updatedAt": "2026-12-16",
-      "boardType": "industry",
-      "brandKey": "harmonyos",
-      "heatScore": 88
-    },
     {
       "id": "devpost-31572",
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -145,7 +57,7 @@
       "summary": "Atlassian 主办全球公开黑客松，聚焦 Machine Learning/AI / Enterprise / Productivity…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Enterprise / Productivity",
-        "全球 12,231 人已报名 · Devpost 官方托管"
+        "全球 12,741 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$120,000 奖金池",
       "prizeValueUsd": 120000,
@@ -167,9 +79,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
-      "participantsCount": 12231,
+      "participantsCount": 12741,
       "boardType": "industry",
       "brandKey": "atlassian",
       "heatScore": 99
@@ -466,7 +378,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/24cb44d5-f078-48e0-8a38-77db8a9d3950.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/01a108fc-c544-4459-ad0b-dc45317fc14c.png",
       "boardType": "industry",
@@ -487,10 +399,10 @@
       "summary": "ForgeHacks 主办全球公开黑客松，聚焦 Beginner Friendly / Machine Learning/AI /…",
       "highlights": [
         "赛道主题：Beginner Friendly / Machine Learning/AI / Social Good",
-        "全球 1,704 人已报名"
+        "全球 1,870 人已报名"
       ],
-      "prizeHeadline": "$30,901 奖金池",
-      "prizeValueUsd": 30901,
+      "prizeHeadline": "$33,001 奖金池",
+      "prizeValueUsd": 33001,
       "perks": [
         "现金奖金",
         "实物/算力资源奖"
@@ -508,9 +420,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/080/048/datas/medium_square.png",
-      "participantsCount": 1704,
+      "participantsCount": 1870,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 92
@@ -547,7 +459,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/44cf6854-22b1-4c5e-8bf0-3e147e725396.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5cc4e9fb-844d-4fef-a186-6bb7588d71b6.JPG",
       "boardType": "industry",
@@ -586,7 +498,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/abfceb0a-7772-4dbe-b0b2-82000d0e3270.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/0f528674-238d-4fec-a1e2-cbfec47cdadc.png",
       "boardType": "industry",
@@ -607,7 +519,7 @@
       "summary": "Zyrelyx 主办全球公开黑客松，聚焦 Machine Learning/AI / Open Ended / Web…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Open Ended / Web",
-        "全球 1,192 人已报名"
+        "全球 1,246 人已报名"
       ],
       "prizeHeadline": "$15,000 奖金池",
       "prizeValueUsd": 15000,
@@ -627,9 +539,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
-      "participantsCount": 1192,
+      "participantsCount": 1246,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 85
@@ -667,10 +579,10 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/a640d3f1-39a2-4649-9347-f63698af3447.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/48b94d66-1ec5-4600-9f2e-b70b0df55d3d.png",
-      "participantsCount": 1218,
+      "participantsCount": 1299,
       "boardType": "industry",
       "brandKey": "datawhale",
       "heatScore": 80
@@ -749,55 +661,13 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/15fe2575-83fd-4f7c-9655-2a213b5e5641.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/4cdb0285-3dfa-40cd-8985-2b50c4baaf0f.png",
-      "participantsCount": 295,
+      "participantsCount": 334,
       "boardType": "industry",
       "brandKey": "modelscope",
-      "heatScore": 73
-    },
-    {
-      "id": "devpost-32026",
-      "title": "Open Agentic Web Challenge",
-      "organizer": "Cognizant",
-      "platform": "Devpost",
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "category": "ai-llm",
-      "region": "global",
-      "mode": "online",
-      "location": "线上",
-      "status": "open",
-      "summary": "Cognizant 主办全球公开黑客松，聚焦 Machine Learning/AI / Web / Social Good…",
-      "highlights": [
-        "赛道主题：Machine Learning/AI / Web / Social Good",
-        "全球 7,613 人已报名"
-      ],
-      "prizeHeadline": "$10,000 奖金池",
-      "prizeValueUsd": 10000,
-      "perks": [
-        "现金奖金",
-        "实物/算力资源奖"
-      ],
-      "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
-      "teamSize": "1-4人（支持个人或组队）",
-      "deliverables": "可运行项目 Demo + 源码仓库 + 英文项目说明与演示视频",
-      "submissionDeadline": "2027-01-11",
-      "startDate": "2026-11-11",
-      "tags": [
-        "Machine Learning/AI",
-        "Web",
-        "Social Good",
-        "Global Online",
-        "Devpost"
-      ],
-      "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
-      "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
-      "participantsCount": 7613,
-      "boardType": "industry",
-      "brandKey": "devpost",
-      "heatScore": 90
+      "heatScore": 75
     },
     {
       "id": "devpost-31571",
@@ -813,7 +683,7 @@
       "summary": "Cloud9 主办全球公开黑客松，聚焦 Databases / Gaming / Machine Learning/AI…",
       "highlights": [
         "赛道主题：Databases / Gaming / Machine Learning/AI",
-        "全球 4,652 人已报名 · Devpost 官方托管"
+        "全球 4,918 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$25,000 奖金池",
       "prizeValueUsd": 25000,
@@ -834,9 +704,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
-      "participantsCount": 4652,
+      "participantsCount": 4918,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 85
@@ -914,7 +784,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "organizerLogo": "https://resources.modelscope.cn/race/image/0873ef9d-12df-4228-9243-0eec45b9e8cb.png",
       "boardType": "industry",
       "brandKey": "modelscope",
@@ -1001,6 +871,45 @@
       "boardType": "industry",
       "brandKey": "bytedance",
       "heatScore": 85
+    },
+    {
+      "id": "modelscope-466",
+      "title": "VentureD黑客松2027上海站正式开启招募！",
+      "organizer": "VentureD",
+      "platform": "魔搭社区",
+      "url": "https://modelscope.cn/competitions/466",
+      "category": "hackathon",
+      "region": "domestic",
+      "mode": "online",
+      "location": "线上",
+      "status": "open",
+      "summary": "VentureD 在魔搭社区发起的技术挑战赛，聚焦开源模型与应用实战，面向全社会开发者开放。",
+      "highlights": [
+        "联合主办：VentureD",
+        "核心激励：直通港科大百万奖金创业大赛上海赛区复赛环节"
+      ],
+      "prizeHeadline": "直通港科大百万奖金创业大赛上海赛区复赛环节",
+      "prizeValueUsd": 0,
+      "perks": [
+        "现金奖励"
+      ],
+      "eligibility": "面向全社会开发者开放（不限学历与职业，个人与团队均可报名）",
+      "teamSize": "个人赛（1人）",
+      "deliverables": "开源代码仓库 + 可运行演示/评测提交 + 方案文档",
+      "submissionDeadline": "2027-01-15",
+      "startDate": "2026-12-21",
+      "tags": [
+        "应用开发赛",
+        "魔搭社区",
+        "开源AI"
+      ],
+      "origin": "auto-sync",
+      "updatedAt": "2026-12-22",
+      "coverImage": "https://resources.modelscope.cn/race/image/a1eef41f-74e9-467e-ba7a-ba3b162e99bc.webp",
+      "organizerLogo": "https://resources.modelscope.cn/race/image/7a526912-c136-4401-8433-3cf3a7e648d5.png",
+      "boardType": "industry",
+      "brandKey": "modelscope",
+      "heatScore": 73
     },
     {
       "id": "dingtalk-ai-assistant-innovation-2026",
@@ -1246,7 +1155,7 @@
       "updatedAt": "2026-12-16",
       "boardType": "industry",
       "brandKey": "huggingface",
-      "heatScore": 81
+      "heatScore": 83
     },
     {
       "id": "kimi-stepfun-longcontext-app-2026",
@@ -1385,7 +1294,7 @@
       "summary": "Twilio 主办全球公开黑客松，聚焦 Machine Learning/AI / Communication / Voice skills…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Communication / Voice skills",
-        "全球 6,143 人已报名 · Devpost 官方托管"
+        "全球 6,567 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$30,000 奖金池",
       "prizeValueUsd": 30000,
@@ -1406,9 +1315,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
-      "participantsCount": 6143,
+      "participantsCount": 6567,
       "boardType": "industry",
       "brandKey": "twilio",
       "heatScore": 93
@@ -1672,7 +1581,7 @@
       "summary": "XR Bootcamp 主办全球公开黑客松，聚焦 AR/VR / Machine Learning/AI / Web…",
       "highlights": [
         "赛道主题：AR/VR / Machine Learning/AI / Web",
-        "全球 1,511 人已报名"
+        "全球 1,629 人已报名"
       ],
       "prizeHeadline": "$65,000 奖金池",
       "prizeValueUsd": 65000,
@@ -1693,9 +1602,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/207/671/datas/medium_square.png",
-      "participantsCount": 1511,
+      "participantsCount": 1629,
       "boardType": "industry",
       "brandKey": "pico",
       "heatScore": 86
@@ -2518,7 +2427,7 @@
       "summary": "nebius 主办全球公开黑客松，聚焦 Machine Learning/AI / Beginner Friendly / Robotic…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Beginner Friendly / Robotic Process Automation",
-        "全球 614 人已报名 · Devpost 官方托管"
+        "全球 812 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$50,000 奖金池",
       "prizeValueUsd": 50000,
@@ -2539,9 +2448,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/medium_square.png",
-      "participantsCount": 614,
+      "participantsCount": 812,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 85
@@ -3105,7 +3014,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/921f46b3-477c-4663-82cb-d7cc708a69b8.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/675139a3-4e4d-4f9a-bd79-4b5845796d14.png",
       "boardType": "industry",
@@ -3638,6 +3547,94 @@
       "heatScore": 92
     },
     {
+      "id": "neurips-arc-agi-reasoning-2026",
+      "title": "NeurIPS × ARC Prize 抽象推理与通用智能挑战赛",
+      "organizer": "NeurIPS Competition Track × ARC Prize",
+      "platform": "Kaggle / ARC Prize",
+      "url": "https://arcprize.org/",
+      "category": "ai-llm",
+      "region": "global",
+      "mode": "online",
+      "location": "全球线上 / NeurIPS",
+      "status": "ended",
+      "summary": "直击大模型记忆局限的网格抽象推理基准（ARC-AGI-2），鼓励测试时训练（TTT）、程序合成与符号神经混合方案。",
+      "highlights": [
+        "Kaggle 离线算力沙盒运行，强制开源才可领奖",
+        "单设高含金量技术论文奖，重点奖励原创思想"
+      ],
+      "prizeHeadline": "$1,000,000 USD 大奖与论文奖",
+      "prizeValueUsd": 1000000,
+      "perks": [
+        "百万美元奖金池",
+        "独立论文奖",
+        "NeurIPS现场受邀"
+      ],
+      "eligibility": "全球 AI 研究员、开发者与跨学科团队开放",
+      "teamSize": "1-5人",
+      "deliverables": "Kaggle 离线可复现代码 + 开源技术论文",
+      "registrationDeadline": "2026-12-19",
+      "submissionDeadline": "2026-12-21",
+      "startDate": "2026-06-15",
+      "tags": [
+        "NeurIPS",
+        "ARC-AGI",
+        "抽象推理",
+        "TTT"
+      ],
+      "origin": "curated",
+      "updatedAt": "2026-12-17",
+      "brandKey": "neurips",
+      "boardType": "research",
+      "venue": "NeurIPS 2026",
+      "ccfTier": "CCF-A",
+      "researchArea": "multimodal-llm",
+      "paperOpportunity": "设独立 Paper Award + NeurIPS 现场演讲",
+      "datasetBenchmark": "ARC-AGI-2 (Private Held-Out Eval)",
+      "computeTier": "Kaggle 离线 GPU · 单卡可做小模型 TTT",
+      "repoUrl": "https://github.com/arcprize/ARC-AGI-2",
+      "heatScore": 91
+    },
+    {
+      "id": "harmonyos-geek-marathon-2026",
+      "title": "鸿蒙极客马拉松：端侧 AI 与软总线专场",
+      "organizer": "华为开发者联盟 × 稀土掘金",
+      "platform": "华为开发者官网",
+      "url": "https://developer.huawei.com/consumer/cn/programs/",
+      "category": "harmony-eco",
+      "region": "domestic",
+      "mode": "offline",
+      "location": "东莞松山湖",
+      "status": "ended",
+      "summary": "36 小时线下极限开发，现场提供全套鸿蒙真机与盘古端侧接口，快速落地分布式软总线协同原型。",
+      "highlights": [
+        "现场配发手机平板穿戴全套真机调试",
+        "聚焦分布式软总线与小艺智能体接入"
+      ],
+      "prizeHeadline": "¥60万现金 + 旗舰真机套装",
+      "prizeValueUsd": 83000,
+      "perks": [
+        "差旅补贴",
+        "真机调试套件",
+        "生态直推"
+      ],
+      "eligibility": "全社会开发者开放报名",
+      "teamSize": "2-4人",
+      "deliverables": "现场可运行原型 + 源码仓 + 5分钟路演",
+      "registrationDeadline": "2026-12-19",
+      "submissionDeadline": "2026-12-21",
+      "startDate": "2026-11-25",
+      "tags": [
+        "HarmonyOS",
+        "软总线",
+        "极客马拉松"
+      ],
+      "origin": "curated",
+      "updatedAt": "2026-12-16",
+      "boardType": "industry",
+      "brandKey": "harmonyos",
+      "heatScore": 75
+    },
+    {
       "id": "neurips-sciml-weather-protein-2026",
       "title": "NeurIPS Scientific ML 气候预测与分子建模挑战赛",
       "organizer": "NeurIPS Competition Track × Kaggle",
@@ -3840,7 +3837,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/c678f60e-3904-4db1-8106-609cf564605c.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/58ff0460-bf1d-4542-81cd-ce1d7b924f4c.png",
       "boardType": "industry",
@@ -3879,7 +3876,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/aad16513-da76-4e8e-93bb-2e50defe78c9.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/6dbba956-0b3c-4da6-9f18-ab75b42c068d.png",
       "boardType": "industry",
@@ -3918,7 +3915,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/90b76273-a7cf-4c05-bce0-a7777d9833f0.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/371b1de5-e756-44eb-bccb-a69f6994d4c4.png",
       "boardType": "industry",
@@ -3998,7 +3995,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/a6d332c9-d835-40e8-98c6-1142498ffc0e.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/19df2ee2-f5fc-4be9-b038-cf1357c1a963.png",
       "boardType": "industry",
@@ -4037,7 +4034,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/b842ba91-563b-4a0b-8733-f90ebb5ecbc4.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5a6f65fe-c745-4313-b146-84952bbcd04f.png",
       "boardType": "industry",
@@ -4076,7 +4073,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/86800116-02b5-4257-b005-d86730752868.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/05a04a1a-3f0e-40ca-b060-e3eab0945f6d.png",
       "boardType": "industry",
@@ -4115,7 +4112,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/b0474f5c-ccc2-4f2f-9fa5-d3da83fa3c51.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/be086eae-cfe2-490d-862a-f6ba68edcc6f.jpg",
       "boardType": "industry",
@@ -4154,7 +4151,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/c055a72b-b06c-4a8a-9821-73dc566ddf81.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/137e05df-cd74-4a0f-979e-21c67f3bd111.png",
       "boardType": "industry",
@@ -4194,7 +4191,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "coverImage": "https://resources.modelscope.cn/race/image/452f9a31-236a-452f-ae25-3b3695cba129.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/20dfac57-6862-4525-93d1-cc32e184125e.jpg",
       "boardType": "industry",
