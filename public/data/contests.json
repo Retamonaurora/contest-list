@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:12:17.973Z",
+  "generatedAt": "2026-12-23T06:47:33.697Z",
   "sources": [
     {
       "name": "精选种子库 (Curated Seed)",
@@ -36,186 +36,13 @@
     {
       "name": "Devpost Global",
       "status": "ok",
-      "fetchedCount": 17,
+      "fetchedCount": 18,
       "acceptedCount": 7,
-      "filteredOutCount": 10,
+      "filteredOutCount": 11,
       "note": "已同步 Devpost 公开高价值黑客松（收录 7 项）"
     }
   ],
   "contests": [
-    {
-      "id": "devpost-31572",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "organizer": "Atlassian",
-      "platform": "Devpost",
-      "url": "https://codegeist2026.devpost.com/",
-      "category": "ai-llm",
-      "region": "global",
-      "mode": "online",
-      "location": "线上",
-      "status": "open",
-      "summary": "Atlassian 主办全球公开黑客松，聚焦 Machine Learning/AI / Enterprise / Productivity…",
-      "highlights": [
-        "赛道主题：Machine Learning/AI / Enterprise / Productivity",
-        "全球 12,741 人已报名 · Devpost 官方托管"
-      ],
-      "prizeHeadline": "$120,000 奖金池",
-      "prizeValueUsd": 120000,
-      "perks": [
-        "现金奖金",
-        "实物/算力资源奖",
-        "官方重点推荐"
-      ],
-      "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
-      "teamSize": "1-4人（支持个人或组队）",
-      "deliverables": "可运行项目 Demo + 源码仓库 + 英文项目说明与演示视频",
-      "submissionDeadline": "2026-12-22",
-      "startDate": "2026-10-27",
-      "tags": [
-        "Machine Learning/AI",
-        "Enterprise",
-        "Productivity",
-        "Global Online",
-        "Devpost"
-      ],
-      "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
-      "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
-      "participantsCount": 12741,
-      "boardType": "industry",
-      "brandKey": "atlassian",
-      "heatScore": 99
-    },
-    {
-      "id": "zhipu-segmentfault-glm-hackathon-2026",
-      "title": "智谱 GLM × 思否冬季 AI 智能体黑客松",
-      "organizer": "智谱 AI × SegmentFault",
-      "platform": "智谱开放平台",
-      "url": "https://open.bigmodel.cn/",
-      "category": "hackathon",
-      "region": "domestic",
-      "mode": "hybrid",
-      "location": "北京 / 线上同步",
-      "status": "open",
-      "summary": "基于智谱 GLM 与 AutoGLM 视觉操作能力做 48 小时极限开发，主攻 GUI 代理与 AI Coding 提效工具。",
-      "highlights": [
-        "报名即发智谱 BigModel 专属推理额度包",
-        "思否全程直播路演，开源作者与 CTO 评审"
-      ],
-      "prizeHeadline": "¥25万现金 + 百万 GLM 额度",
-      "prizeValueUsd": 34700,
-      "perks": [
-        "GLM额度包",
-        "思否直播曝光",
-        "开源导师点评"
-      ],
-      "eligibility": "全行业工程师与独立开发者均可参赛",
-      "teamSize": "1-4人",
-      "deliverables": "可运行 Demo/CLI + 开源仓库 + 3分钟路演",
-      "registrationDeadline": "2026-12-20",
-      "submissionDeadline": "2026-12-22",
-      "startDate": "2026-12-01",
-      "tags": [
-        "GLM",
-        "AutoGLM",
-        "AI Coding",
-        "黑客松"
-      ],
-      "origin": "curated",
-      "updatedAt": "2026-12-16",
-      "boardType": "industry",
-      "brandKey": "zhipu",
-      "heatScore": 88
-    },
-    {
-      "id": "bytedance-trae-ai-coding-hackathon-2026",
-      "title": "Trae × 豆包 AI 编程极限黑客松",
-      "organizer": "字节跳动 Trae 团队",
-      "platform": "Trae 官网",
-      "url": "https://www.trae.ai/",
-      "category": "hackathon",
-      "region": "domestic",
-      "mode": "hybrid",
-      "location": "上海 / 线上同步",
-      "status": "open",
-      "summary": "用 Trae AI 原生 IDE 在 48 小时内从零构建完整软件产品或开发者插件，检验人机协同编程极限交付效率。",
-      "highlights": [
-        "基于 Trae Builder 模式极限交付",
-        "评委关注产品完成度、交互体验与工程巧思"
-      ],
-      "prizeHeadline": "¥20万现金 + Pro 会员权益",
-      "prizeValueUsd": 27800,
-      "perks": [
-        "Trae Pro会员",
-        "上海线下交流",
-        "官方案例展示"
-      ],
-      "eligibility": "全球软件工程师与独立开发者均可参赛",
-      "teamSize": "1-3人",
-      "deliverables": "可访问产品/插件 + GitHub 仓库 + 演示视频",
-      "registrationDeadline": "2026-12-20",
-      "submissionDeadline": "2026-12-22",
-      "startDate": "2026-12-04",
-      "tags": [
-        "Trae",
-        "AI Coding",
-        "Vibe Coding",
-        "黑客松"
-      ],
-      "origin": "curated",
-      "updatedAt": "2026-12-16",
-      "boardType": "industry",
-      "brandKey": "bytedance",
-      "heatScore": 85
-    },
-    {
-      "id": "eccv-bop-6d-pose-challenge-2026",
-      "title": "BOP Challenge：通用物体 6D 位姿估计与跟踪基准赛",
-      "organizer": "R6D Workshop × CTU Prague",
-      "platform": "BOP Benchmark",
-      "url": "https://bop.felk.cvut.cz/",
-      "category": "hardware-iot",
-      "region": "global",
-      "mode": "online",
-      "location": "全球线上",
-      "status": "open",
-      "summary": "国际公认的物体 6D 位姿估计黄金基准，聚焦无训练新物体检测、CAD 模型配准与遮挡抓取场景高精度位姿回归。",
-      "highlights": [
-        "涵盖未知物体 6D 位姿检测与 RGB-D 跟踪",
-        "长期开放官方榜单，论文实验必备核心对比基准"
-      ],
-      "prizeHeadline": "顶会 Workshop 最佳方案奖 + 论文共著",
-      "prizeValueUsd": 5000,
-      "perks": [
-        "Workshop论文共著",
-        "官方权威榜单",
-        "开源工具链"
-      ],
-      "eligibility": "全球 3D 视觉与机器人研究团队均可提交",
-      "teamSize": "1-6人",
-      "deliverables": "BOP 格式测试集位姿预测 JSON + 方法说明",
-      "registrationDeadline": "2026-12-20",
-      "submissionDeadline": "2026-12-22",
-      "startDate": "2026-09-15",
-      "tags": [
-        "6D位姿",
-        "BOP",
-        "机器人抓取",
-        "3D视觉"
-      ],
-      "origin": "curated",
-      "updatedAt": "2026-12-17",
-      "brandKey": "eccv",
-      "boardType": "research",
-      "venue": "ECCV 2026",
-      "ccfTier": "CCF-B",
-      "researchArea": "3d-slam",
-      "paperOpportunity": "Top 方法受邀合著 ECCV/CVPR BOP 总结论文",
-      "datasetBenchmark": "BOP-Classic / YCB-V / T-LESS",
-      "computeTier": "单卡 8-24GB 可做推理与轻量微调",
-      "repoUrl": "https://github.com/thodan/bop_toolkit",
-      "heatScore": 91
-    },
     {
       "id": "tencent-cloud-dev-hackathon-2026",
       "title": "腾讯云 CloudBase 与 AI 编程开发者黑客松",
@@ -378,7 +205,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/24cb44d5-f078-48e0-8a38-77db8a9d3950.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/01a108fc-c544-4459-ad0b-dc45317fc14c.png",
       "boardType": "industry",
@@ -399,7 +226,7 @@
       "summary": "ForgeHacks 主办全球公开黑客松，聚焦 Beginner Friendly / Machine Learning/AI /…",
       "highlights": [
         "赛道主题：Beginner Friendly / Machine Learning/AI / Social Good",
-        "全球 1,870 人已报名"
+        "全球 2,033 人已报名"
       ],
       "prizeHeadline": "$33,001 奖金池",
       "prizeValueUsd": 33001,
@@ -420,9 +247,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/080/048/datas/medium_square.png",
-      "participantsCount": 1870,
+      "participantsCount": 2033,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 92
@@ -459,7 +286,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/44cf6854-22b1-4c5e-8bf0-3e147e725396.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5cc4e9fb-844d-4fef-a186-6bb7588d71b6.JPG",
       "boardType": "industry",
@@ -498,12 +325,12 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/abfceb0a-7772-4dbe-b0b2-82000d0e3270.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/0f528674-238d-4fec-a1e2-cbfec47cdadc.png",
       "boardType": "industry",
       "brandKey": "modelscope",
-      "heatScore": 88
+      "heatScore": 91
     },
     {
       "id": "devpost-32231",
@@ -519,7 +346,7 @@
       "summary": "Zyrelyx 主办全球公开黑客松，聚焦 Machine Learning/AI / Open Ended / Web…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Open Ended / Web",
-        "全球 1,246 人已报名"
+        "全球 1,307 人已报名"
       ],
       "prizeHeadline": "$15,000 奖金池",
       "prizeValueUsd": 15000,
@@ -539,12 +366,51 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
-      "participantsCount": 1246,
+      "participantsCount": 1307,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 85
+    },
+    {
+      "id": "modelscope-468",
+      "title": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
+      "organizer": "智谷未来",
+      "platform": "魔搭社区",
+      "url": "https://modelscope.cn/competitions/468",
+      "category": "hackathon",
+      "region": "domestic",
+      "mode": "online",
+      "location": "线上",
+      "status": "open",
+      "summary": "智谷未来 在魔搭社区发起的技术挑战赛，聚焦开源模型与应用实战，面向全社会开发者开放。",
+      "highlights": [
+        "联合主办：智谷未来",
+        "魔搭社区官方托管，支持开源项目提交与评测"
+      ],
+      "prizeHeadline": "官方现金/算力及社区激励（详见官网）",
+      "prizeValueUsd": 0,
+      "perks": [
+        "开源社区曝光"
+      ],
+      "eligibility": "面向全社会开发者开放（不限学历与职业，个人与团队均可报名）",
+      "teamSize": "个人赛（1人）",
+      "deliverables": "开源代码仓库 + 可运行演示/评测提交 + 方案文档",
+      "submissionDeadline": "2026-12-31",
+      "startDate": "2026-12-22",
+      "tags": [
+        "应用开发赛",
+        "魔搭社区",
+        "开源AI"
+      ],
+      "origin": "auto-sync",
+      "updatedAt": "2026-12-23",
+      "coverImage": "https://resources.modelscope.cn/race/image/11507273-7199-42e5-b67f-6e3bba50b302.png",
+      "organizerLogo": "https://resources.modelscope.cn/race/image/a4b2d0b4-532b-4f20-ada7-ecb21af0a30e.png",
+      "boardType": "industry",
+      "brandKey": "modelscope",
+      "heatScore": 75
     },
     {
       "id": "modelscope-451",
@@ -579,10 +445,10 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/a640d3f1-39a2-4649-9347-f63698af3447.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/48b94d66-1ec5-4600-9f2e-b70b0df55d3d.png",
-      "participantsCount": 1299,
+      "participantsCount": 1356,
       "boardType": "industry",
       "brandKey": "datawhale",
       "heatScore": 80
@@ -661,13 +527,56 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/15fe2575-83fd-4f7c-9655-2a213b5e5641.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/4cdb0285-3dfa-40cd-8985-2b50c4baaf0f.png",
-      "participantsCount": 334,
+      "participantsCount": 383,
       "boardType": "industry",
       "brandKey": "modelscope",
       "heatScore": 75
+    },
+    {
+      "id": "devpost-32026",
+      "title": "Open Agentic Web Challenge",
+      "organizer": "Cognizant",
+      "platform": "Devpost",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "category": "ai-llm",
+      "region": "global",
+      "mode": "online",
+      "location": "线上",
+      "status": "open",
+      "summary": "Cognizant 主办全球公开黑客松，聚焦 Machine Learning/AI / Web / Social Good…",
+      "highlights": [
+        "赛道主题：Machine Learning/AI / Web / Social Good",
+        "全球 8,230 人已报名"
+      ],
+      "prizeHeadline": "$10,000 奖金池",
+      "prizeValueUsd": 10000,
+      "perks": [
+        "现金奖金",
+        "实物/算力资源奖",
+        "官方重点推荐"
+      ],
+      "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
+      "teamSize": "1-4人（支持个人或组队）",
+      "deliverables": "可运行项目 Demo + 源码仓库 + 英文项目说明与演示视频",
+      "submissionDeadline": "2027-01-11",
+      "startDate": "2026-11-11",
+      "tags": [
+        "Machine Learning/AI",
+        "Web",
+        "Social Good",
+        "Global Online",
+        "Devpost"
+      ],
+      "origin": "auto-sync",
+      "updatedAt": "2026-12-23",
+      "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
+      "participantsCount": 8230,
+      "boardType": "industry",
+      "brandKey": "devpost",
+      "heatScore": 90
     },
     {
       "id": "devpost-31571",
@@ -683,7 +592,7 @@
       "summary": "Cloud9 主办全球公开黑客松，聚焦 Databases / Gaming / Machine Learning/AI…",
       "highlights": [
         "赛道主题：Databases / Gaming / Machine Learning/AI",
-        "全球 4,918 人已报名 · Devpost 官方托管"
+        "全球 5,253 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$25,000 奖金池",
       "prizeValueUsd": 25000,
@@ -704,12 +613,12 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
-      "participantsCount": 4918,
+      "participantsCount": 5253,
       "boardType": "industry",
       "brandKey": "devpost",
-      "heatScore": 85
+      "heatScore": 88
     },
     {
       "id": "cloudflare-workers-ai-challenge",
@@ -784,7 +693,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "organizerLogo": "https://resources.modelscope.cn/race/image/0873ef9d-12df-4228-9243-0eec45b9e8cb.png",
       "boardType": "industry",
       "brandKey": "modelscope",
@@ -904,7 +813,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/a1eef41f-74e9-467e-ba7a-ba3b162e99bc.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/7a526912-c136-4401-8433-3cf3a7e648d5.png",
       "boardType": "industry",
@@ -1196,7 +1105,7 @@
       "updatedAt": "2026-12-16",
       "boardType": "industry",
       "brandKey": "kimi",
-      "heatScore": 81
+      "heatScore": 83
     },
     {
       "id": "baidu-paddlepaddle-industry-challenge-2026",
@@ -1294,7 +1203,7 @@
       "summary": "Twilio 主办全球公开黑客松，聚焦 Machine Learning/AI / Communication / Voice skills…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Communication / Voice skills",
-        "全球 6,567 人已报名 · Devpost 官方托管"
+        "全球 7,146 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$30,000 奖金池",
       "prizeValueUsd": 30000,
@@ -1315,9 +1224,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
-      "participantsCount": 6567,
+      "participantsCount": 7146,
       "boardType": "industry",
       "brandKey": "twilio",
       "heatScore": 93
@@ -1581,10 +1490,10 @@
       "summary": "XR Bootcamp 主办全球公开黑客松，聚焦 AR/VR / Machine Learning/AI / Web…",
       "highlights": [
         "赛道主题：AR/VR / Machine Learning/AI / Web",
-        "全球 1,629 人已报名"
+        "全球 1,835 人已报名"
       ],
-      "prizeHeadline": "$65,000 奖金池",
-      "prizeValueUsd": 65000,
+      "prizeHeadline": "$66,000 奖金池",
+      "prizeValueUsd": 66000,
       "perks": [
         "现金奖金",
         "官方重点推荐"
@@ -1602,9 +1511,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/207/671/datas/medium_square.png",
-      "participantsCount": 1629,
+      "participantsCount": 1835,
       "boardType": "industry",
       "brandKey": "pico",
       "heatScore": 86
@@ -2427,7 +2336,7 @@
       "summary": "nebius 主办全球公开黑客松，聚焦 Machine Learning/AI / Beginner Friendly / Robotic…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Beginner Friendly / Robotic Process Automation",
-        "全球 812 人已报名 · Devpost 官方托管"
+        "全球 1,007 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$50,000 奖金池",
       "prizeValueUsd": 50000,
@@ -2448,12 +2357,12 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/medium_square.png",
-      "participantsCount": 812,
+      "participantsCount": 1007,
       "boardType": "industry",
       "brandKey": "devpost",
-      "heatScore": 85
+      "heatScore": 88
     },
     {
       "id": "cvpr-ntire-restoration-2027",
@@ -3014,7 +2923,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/921f46b3-477c-4663-82cb-d7cc708a69b8.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/675139a3-4e4d-4f9a-bd79-4b5845796d14.png",
       "boardType": "industry",
@@ -3547,6 +3456,136 @@
       "heatScore": 92
     },
     {
+      "id": "zhipu-segmentfault-glm-hackathon-2026",
+      "title": "智谱 GLM × 思否冬季 AI 智能体黑客松",
+      "organizer": "智谱 AI × SegmentFault",
+      "platform": "智谱开放平台",
+      "url": "https://open.bigmodel.cn/",
+      "category": "hackathon",
+      "region": "domestic",
+      "mode": "hybrid",
+      "location": "北京 / 线上同步",
+      "status": "ended",
+      "summary": "基于智谱 GLM 与 AutoGLM 视觉操作能力做 48 小时极限开发，主攻 GUI 代理与 AI Coding 提效工具。",
+      "highlights": [
+        "报名即发智谱 BigModel 专属推理额度包",
+        "思否全程直播路演，开源作者与 CTO 评审"
+      ],
+      "prizeHeadline": "¥25万现金 + 百万 GLM 额度",
+      "prizeValueUsd": 34700,
+      "perks": [
+        "GLM额度包",
+        "思否直播曝光",
+        "开源导师点评"
+      ],
+      "eligibility": "全行业工程师与独立开发者均可参赛",
+      "teamSize": "1-4人",
+      "deliverables": "可运行 Demo/CLI + 开源仓库 + 3分钟路演",
+      "registrationDeadline": "2026-12-20",
+      "submissionDeadline": "2026-12-22",
+      "startDate": "2026-12-01",
+      "tags": [
+        "GLM",
+        "AutoGLM",
+        "AI Coding",
+        "黑客松"
+      ],
+      "origin": "curated",
+      "updatedAt": "2026-12-16",
+      "boardType": "industry",
+      "brandKey": "zhipu",
+      "heatScore": 75
+    },
+    {
+      "id": "bytedance-trae-ai-coding-hackathon-2026",
+      "title": "Trae × 豆包 AI 编程极限黑客松",
+      "organizer": "字节跳动 Trae 团队",
+      "platform": "Trae 官网",
+      "url": "https://www.trae.ai/",
+      "category": "hackathon",
+      "region": "domestic",
+      "mode": "hybrid",
+      "location": "上海 / 线上同步",
+      "status": "ended",
+      "summary": "用 Trae AI 原生 IDE 在 48 小时内从零构建完整软件产品或开发者插件，检验人机协同编程极限交付效率。",
+      "highlights": [
+        "基于 Trae Builder 模式极限交付",
+        "评委关注产品完成度、交互体验与工程巧思"
+      ],
+      "prizeHeadline": "¥20万现金 + Pro 会员权益",
+      "prizeValueUsd": 27800,
+      "perks": [
+        "Trae Pro会员",
+        "上海线下交流",
+        "官方案例展示"
+      ],
+      "eligibility": "全球软件工程师与独立开发者均可参赛",
+      "teamSize": "1-3人",
+      "deliverables": "可访问产品/插件 + GitHub 仓库 + 演示视频",
+      "registrationDeadline": "2026-12-20",
+      "submissionDeadline": "2026-12-22",
+      "startDate": "2026-12-04",
+      "tags": [
+        "Trae",
+        "AI Coding",
+        "Vibe Coding",
+        "黑客松"
+      ],
+      "origin": "curated",
+      "updatedAt": "2026-12-16",
+      "boardType": "industry",
+      "brandKey": "bytedance",
+      "heatScore": 72
+    },
+    {
+      "id": "eccv-bop-6d-pose-challenge-2026",
+      "title": "BOP Challenge：通用物体 6D 位姿估计与跟踪基准赛",
+      "organizer": "R6D Workshop × CTU Prague",
+      "platform": "BOP Benchmark",
+      "url": "https://bop.felk.cvut.cz/",
+      "category": "hardware-iot",
+      "region": "global",
+      "mode": "online",
+      "location": "全球线上",
+      "status": "ended",
+      "summary": "国际公认的物体 6D 位姿估计黄金基准，聚焦无训练新物体检测、CAD 模型配准与遮挡抓取场景高精度位姿回归。",
+      "highlights": [
+        "涵盖未知物体 6D 位姿检测与 RGB-D 跟踪",
+        "长期开放官方榜单，论文实验必备核心对比基准"
+      ],
+      "prizeHeadline": "顶会 Workshop 最佳方案奖 + 论文共著",
+      "prizeValueUsd": 5000,
+      "perks": [
+        "Workshop论文共著",
+        "官方权威榜单",
+        "开源工具链"
+      ],
+      "eligibility": "全球 3D 视觉与机器人研究团队均可提交",
+      "teamSize": "1-6人",
+      "deliverables": "BOP 格式测试集位姿预测 JSON + 方法说明",
+      "registrationDeadline": "2026-12-20",
+      "submissionDeadline": "2026-12-22",
+      "startDate": "2026-09-15",
+      "tags": [
+        "6D位姿",
+        "BOP",
+        "机器人抓取",
+        "3D视觉"
+      ],
+      "origin": "curated",
+      "updatedAt": "2026-12-17",
+      "brandKey": "eccv",
+      "boardType": "research",
+      "venue": "ECCV 2026",
+      "ccfTier": "CCF-B",
+      "researchArea": "3d-slam",
+      "paperOpportunity": "Top 方法受邀合著 ECCV/CVPR BOP 总结论文",
+      "datasetBenchmark": "BOP-Classic / YCB-V / T-LESS",
+      "computeTier": "单卡 8-24GB 可做推理与轻量微调",
+      "repoUrl": "https://github.com/thodan/bop_toolkit",
+      "heatScore": 78
+    },
+    {
       "id": "neurips-arc-agi-reasoning-2026",
       "title": "NeurIPS × ARC Prize 抽象推理与通用智能挑战赛",
       "organizer": "NeurIPS Competition Track × ARC Prize",
@@ -3837,7 +3876,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/c678f60e-3904-4db1-8106-609cf564605c.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/58ff0460-bf1d-4542-81cd-ce1d7b924f4c.png",
       "boardType": "industry",
@@ -3876,7 +3915,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/aad16513-da76-4e8e-93bb-2e50defe78c9.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/6dbba956-0b3c-4da6-9f18-ab75b42c068d.png",
       "boardType": "industry",
@@ -3915,7 +3954,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/90b76273-a7cf-4c05-bce0-a7777d9833f0.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/371b1de5-e756-44eb-bccb-a69f6994d4c4.png",
       "boardType": "industry",
@@ -3995,7 +4034,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/a6d332c9-d835-40e8-98c6-1142498ffc0e.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/19df2ee2-f5fc-4be9-b038-cf1357c1a963.png",
       "boardType": "industry",
@@ -4034,7 +4073,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/b842ba91-563b-4a0b-8733-f90ebb5ecbc4.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5a6f65fe-c745-4313-b146-84952bbcd04f.png",
       "boardType": "industry",
@@ -4073,7 +4112,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/86800116-02b5-4257-b005-d86730752868.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/05a04a1a-3f0e-40ca-b060-e3eab0945f6d.png",
       "boardType": "industry",
@@ -4112,51 +4151,12 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/b0474f5c-ccc2-4f2f-9fa5-d3da83fa3c51.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/be086eae-cfe2-490d-862a-f6ba68edcc6f.jpg",
       "boardType": "industry",
       "brandKey": "modelscope",
       "heatScore": 78
-    },
-    {
-      "id": "modelscope-386",
-      "title": "群核科技Ahoolo 全球3D AI黑客松",
-      "organizer": "群核科技",
-      "platform": "魔搭社区",
-      "url": "https://modelscope.cn/competitions/386",
-      "category": "ai-llm",
-      "region": "domestic",
-      "mode": "online",
-      "location": "线上",
-      "status": "ended",
-      "summary": "本届黑客松，我们不设命题。只需你使用3D生成模型Aholo Lux3D，完成一份3D AI作品或Demo。",
-      "highlights": [
-        "联合主办：群核科技",
-        "核心激励：¥32万元奖金池"
-      ],
-      "prizeHeadline": "¥32万元奖金池",
-      "prizeValueUsd": 44800,
-      "perks": [
-        "现金奖励"
-      ],
-      "eligibility": "面向全社会开发者开放（不限学历与职业，个人与团队均可报名）",
-      "teamSize": "个人赛（1人）",
-      "deliverables": "开源代码仓库 + 可运行演示/评测提交 + 方案文档",
-      "submissionDeadline": "2026-11-19",
-      "startDate": "2026-10-18",
-      "tags": [
-        "Hackathon",
-        "魔搭社区",
-        "开源AI"
-      ],
-      "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
-      "coverImage": "https://resources.modelscope.cn/race/image/c055a72b-b06c-4a8a-9821-73dc566ddf81.jpeg",
-      "organizerLogo": "https://resources.modelscope.cn/race/image/137e05df-cd74-4a0f-979e-21c67f3bd111.png",
-      "boardType": "industry",
-      "brandKey": "modelscope",
-      "heatScore": 74
     },
     {
       "id": "modelscope-432",
@@ -4191,7 +4191,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "coverImage": "https://resources.modelscope.cn/race/image/452f9a31-236a-452f-ae25-3b3695cba129.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/20dfac57-6862-4525-93d1-cc32e184125e.jpg",
       "boardType": "industry",
