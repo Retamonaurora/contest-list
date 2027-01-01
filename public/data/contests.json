@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:34:57.089Z",
+  "generatedAt": "2027-01-01T07:47:33.252Z",
   "sources": [
     {
       "name": "精选种子库 (Curated Seed)",
@@ -36,54 +36,13 @@
     {
       "name": "Devpost Global",
       "status": "ok",
-      "fetchedCount": 17,
+      "fetchedCount": 18,
       "acceptedCount": 6,
-      "filteredOutCount": 11,
+      "filteredOutCount": 12,
       "note": "已同步 Devpost 公开高价值黑客松（收录 6 项）"
     }
   ],
   "contests": [
-    {
-      "id": "devpost-32231",
-      "title": "Zyrelyx Global AI Hackathon",
-      "organizer": "Zyrelyx",
-      "platform": "Devpost",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "category": "ai-llm",
-      "region": "global",
-      "mode": "online",
-      "location": "线上",
-      "status": "open",
-      "summary": "Zyrelyx 主办全球公开黑客松，聚焦 Machine Learning/AI / Open Ended / Web…",
-      "highlights": [
-        "赛道主题：Machine Learning/AI / Open Ended / Web",
-        "全球 1,869 人已报名"
-      ],
-      "prizeHeadline": "$14,375 奖金池",
-      "prizeValueUsd": 14375,
-      "perks": [
-        "现金奖金"
-      ],
-      "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
-      "teamSize": "1-4人（支持个人或组队）",
-      "deliverables": "可运行项目 Demo + 源码仓库 + 英文项目说明与演示视频",
-      "submissionDeadline": "2026-12-31",
-      "startDate": "2026-12-01",
-      "tags": [
-        "Machine Learning/AI",
-        "Open Ended",
-        "Web",
-        "Global Online",
-        "Devpost"
-      ],
-      "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
-      "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
-      "participantsCount": 1869,
-      "boardType": "industry",
-      "brandKey": "devpost",
-      "heatScore": 88
-    },
     {
       "id": "modelscope-451",
       "title": "Build on SGLang 线上黑客松",
@@ -117,10 +76,10 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/a640d3f1-39a2-4649-9347-f63698af3447.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/48b94d66-1ec5-4600-9f2e-b70b0df55d3d.png",
-      "participantsCount": 1857,
+      "participantsCount": 1920,
       "boardType": "industry",
       "brandKey": "datawhale",
       "heatScore": 83
@@ -164,7 +123,7 @@
       "updatedAt": "2026-12-16",
       "boardType": "industry",
       "brandKey": "datawhale",
-      "heatScore": 81
+      "heatScore": 84
     },
     {
       "id": "modelscope-455",
@@ -199,10 +158,10 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/15b6b062-817a-42ce-b5d5-eb22bb5e1a9a.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/4cdb0285-3dfa-40cd-8985-2b50c4baaf0f.png",
-      "participantsCount": 893,
+      "participantsCount": 963,
       "boardType": "industry",
       "brandKey": "modelscope",
       "heatScore": 75
@@ -221,7 +180,7 @@
       "summary": "Cognizant 主办全球公开黑客松，聚焦 Machine Learning/AI / Web / Social Good…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Web / Social Good",
-        "全球 11,067 人已报名"
+        "全球 11,338 人已报名"
       ],
       "prizeHeadline": "$10,000 奖金池",
       "prizeValueUsd": 10000,
@@ -243,9 +202,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
-      "participantsCount": 11067,
+      "participantsCount": 11338,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 90
@@ -264,7 +223,7 @@
       "summary": "Cloud9 主办全球公开黑客松，聚焦 Databases / Gaming / Machine Learning/AI…",
       "highlights": [
         "赛道主题：Databases / Gaming / Machine Learning/AI",
-        "全球 7,193 人已报名 · Devpost 官方托管"
+        "全球 7,326 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$25,000 奖金池",
       "prizeValueUsd": 25000,
@@ -285,9 +244,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
-      "participantsCount": 7193,
+      "participantsCount": 7326,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 88
@@ -365,7 +324,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "organizerLogo": "https://resources.modelscope.cn/race/image/0873ef9d-12df-4228-9243-0eec45b9e8cb.png",
       "boardType": "industry",
       "brandKey": "modelscope",
@@ -485,7 +444,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/a1eef41f-74e9-467e-ba7a-ba3b162e99bc.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/7a526912-c136-4401-8433-3cf3a7e648d5.png",
       "boardType": "industry",
@@ -875,7 +834,7 @@
       "summary": "Twilio 主办全球公开黑客松，聚焦 Machine Learning/AI / Communication / Voice skills…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Communication / Voice skills",
-        "全球 9,974 人已报名 · Devpost 官方托管"
+        "全球 10,190 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$30,000 奖金池",
       "prizeValueUsd": 30000,
@@ -896,9 +855,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
-      "participantsCount": 9974,
+      "participantsCount": 10190,
       "boardType": "industry",
       "brandKey": "twilio",
       "heatScore": 95
@@ -1146,7 +1105,7 @@
       "updatedAt": "2026-12-16",
       "boardType": "industry",
       "brandKey": "horizon",
-      "heatScore": 79
+      "heatScore": 81
     },
     {
       "id": "devpost-31886",
@@ -1162,7 +1121,7 @@
       "summary": "XR Bootcamp 主办全球公开黑客松，聚焦 AR/VR / Machine Learning/AI / Web…",
       "highlights": [
         "赛道主题：AR/VR / Machine Learning/AI / Web",
-        "全球 2,427 人已报名"
+        "全球 2,462 人已报名"
       ],
       "prizeHeadline": "$66,000 奖金池",
       "prizeValueUsd": 66000,
@@ -1183,9 +1142,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/207/671/datas/medium_square.png",
-      "participantsCount": 2427,
+      "participantsCount": 2462,
       "boardType": "industry",
       "brandKey": "pico",
       "heatScore": 86
@@ -2008,13 +1967,12 @@
       "summary": "nebius 主办全球公开黑客松，聚焦 Machine Learning/AI / Beginner Friendly / Robotic…",
       "highlights": [
         "赛道主题：Machine Learning/AI / Beginner Friendly / Robotic Process Automation",
-        "全球 3,406 人已报名 · Devpost 官方托管"
+        "全球 3,548 人已报名 · Devpost 官方托管"
       ],
       "prizeHeadline": "$50,000 奖金池",
       "prizeValueUsd": 50000,
       "perks": [
         "现金奖金",
-        "实物/算力资源奖",
         "官方重点推荐"
       ],
       "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
@@ -2029,9 +1987,9 @@
         "Devpost"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/medium_square.png",
-      "participantsCount": 3406,
+      "participantsCount": 3548,
       "boardType": "industry",
       "brandKey": "devpost",
       "heatScore": 88
@@ -2275,6 +2233,46 @@
       "computeTier": "单卡 24GB 可跑单赛道 · 完整训练建议多卡",
       "repoUrl": "https://github.com/facebookresearch/Ego4d",
       "heatScore": 94
+    },
+    {
+      "id": "devpost-31134",
+      "title": "MACHINE AGE",
+      "organizer": "Paramam",
+      "platform": "Devpost",
+      "url": "https://machineage.devpost.com/",
+      "category": "ai-llm",
+      "region": "global",
+      "mode": "online",
+      "location": "线上",
+      "status": "open",
+      "summary": "Paramam 主办全球公开黑客松，聚焦 Machine Learning/AI，面向开发者征集可运行原型与开源作品。",
+      "highlights": [
+        "赛道主题：Machine Learning/AI",
+        "全球 614 人已报名"
+      ],
+      "prizeHeadline": "$10,000 奖金池",
+      "prizeValueUsd": 10000,
+      "perks": [
+        "现金奖金",
+        "实物/算力资源奖"
+      ],
+      "eligibility": "全球开发者公开可报（不限职业与学历，具体条款见 Devpost 规则页）",
+      "teamSize": "1-4人（支持个人或组队）",
+      "deliverables": "可运行项目 Demo + 源码仓库 + 英文项目说明与演示视频",
+      "submissionDeadline": "2027-03-31",
+      "startDate": "2027-01-01",
+      "tags": [
+        "Machine Learning/AI",
+        "Global Online",
+        "Devpost"
+      ],
+      "origin": "auto-sync",
+      "updatedAt": "2027-01-01",
+      "coverImage": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/medium_square.png",
+      "participantsCount": 614,
+      "boardType": "industry",
+      "brandKey": "devpost",
+      "heatScore": 81
     },
     {
       "id": "cvpr-gen3d-world-model-2027",
@@ -2595,7 +2593,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/921f46b3-477c-4663-82cb-d7cc708a69b8.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/675139a3-4e4d-4f9a-bd79-4b5845796d14.png",
       "boardType": "industry",
@@ -3159,7 +3157,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/44cf6854-22b1-4c5e-8bf0-3e147e725396.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5cc4e9fb-844d-4fef-a186-6bb7588d71b6.JPG",
       "boardType": "industry",
@@ -3198,7 +3196,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/24cb44d5-f078-48e0-8a38-77db8a9d3950.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/01a108fc-c544-4459-ad0b-dc45317fc14c.png",
       "boardType": "industry",
@@ -3756,7 +3754,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/c678f60e-3904-4db1-8106-609cf564605c.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/58ff0460-bf1d-4542-81cd-ce1d7b924f4c.png",
       "boardType": "industry",
@@ -3795,7 +3793,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/aad16513-da76-4e8e-93bb-2e50defe78c9.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/6dbba956-0b3c-4da6-9f18-ab75b42c068d.png",
       "boardType": "industry",
@@ -3834,7 +3832,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/90b76273-a7cf-4c05-bce0-a7777d9833f0.png",
       "organizerLogo": "https://resources.modelscope.cn/race/image/371b1de5-e756-44eb-bccb-a69f6994d4c4.png",
       "boardType": "industry",
@@ -3914,7 +3912,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/b842ba91-563b-4a0b-8733-f90ebb5ecbc4.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/5a6f65fe-c745-4313-b146-84952bbcd04f.png",
       "boardType": "industry",
@@ -3953,7 +3951,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/86800116-02b5-4257-b005-d86730752868.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/05a04a1a-3f0e-40ca-b060-e3eab0945f6d.png",
       "boardType": "industry",
@@ -3992,7 +3990,7 @@
         "机器人/开源硬件"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/b0474f5c-ccc2-4f2f-9fa5-d3da83fa3c51.webp",
       "organizerLogo": "https://resources.modelscope.cn/race/image/be086eae-cfe2-490d-862a-f6ba68edcc6f.jpg",
       "boardType": "industry",
@@ -4031,7 +4029,7 @@
         "开源AI"
       ],
       "origin": "auto-sync",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "coverImage": "https://resources.modelscope.cn/race/image/c055a72b-b06c-4a8a-9821-73dc566ddf81.jpeg",
       "organizerLogo": "https://resources.modelscope.cn/race/image/137e05df-cd74-4a0f-979e-21c67f3bd111.png",
       "boardType": "industry",
